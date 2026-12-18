@@ -14,6 +14,7 @@
 - Painting
 
 ## Guides
+- [Residential Painting Jacksonville, Room by Room](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/residential-painting-jacksonville/): Residential Painting Jacksonville homeowners get help planning interior, exterior, and cabinet work with clear estimates. Call A New Leaf Painting Contractors
 - [House painters Jacksonville FL for your home](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/house-painters-jacksonville-fl/): House painters Jacksonville FL for careful prep, repairs, and interior or exterior work. Get a clear estimate from A New Leaf in Jacksonville today.
 - [Interior Painters in Jacksonville FL](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/interior-painters-jacksonville-fl/): If you're looking for interior painters in jacksonville fl, choose a provider who explains the prep, surfaces, paint plan, and schedule before work begins.
 - [Exterior Painters in Jacksonville FL](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/exterior-painters-jacksonville-fl/): If you’re searching for exterior painters in jacksonville fl, choose a contractor who looks closely at the surfaces and explains the preparation, products, an
@@ -30,7 +31,6 @@
 - [Best House Painters Fl Jacksonville](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/best-house-painters-fl-jacksonville/): Best House Painters Fl Jacksonville helps you compare project scope and preparation in Jacksonville. Request a free estimate from A New Leaf Painting Contract
 - [House Painters Jacksonville for a well-planned job](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/house-painters-jacksonville/): House Painters Jacksonville for a clear project plan, careful surface prep, and home painting. Call A New Leaf Painting Contractors to arrange an estimate.
 - [House Painting Jacksonville, Planned With Care](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/house-painting-jacksonville/): House Painting Jacksonville homeowners can plan with careful prep, clear estimates, and repair options from A New Leaf Painting Contractors. Call today.
-- [Residential Painting Jacksonville, Room by Room](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/residential-painting-jacksonville/): Residential Painting Jacksonville homeowners get help planning interior, exterior, and cabinet work with clear estimates. Call A New Leaf Painting Contractors
 - [Interior Painting Jacksonville for a Fresh, Clean Finish](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/interior-painting-jacksonville/): Interior Painting Jacksonville can refresh worn rooms with careful prep and protected spaces. Request a clear written estimate from our Jacksonville team toda
 - [Exterior Painting Jacksonville, From Prep to Finish](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/exterior-painting-jacksonville/): Exterior Painting Jacksonville can renew painted surfaces with careful preparation and repair planning. Request a clear written estimate for your home today.
 - [Top House Painters Fl in Jacksonville](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/top-house-painters-fl-in-jacksonville/): Top House Painters Fl in Jacksonville can help you plan repairs and paint with care. Get a clear written estimate from A New Leaf Painting Contractors.
@@ -52,4 +52,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/news/rss.xml)
-- [Main resource site](https://a-new-leaf-jacksonville-painting.localwebsites.chatgpt.site)
+- [Main resource site](https://new-leaf-painting-jacksonville.localwebsites.chatgpt.site)
