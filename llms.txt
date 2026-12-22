@@ -14,7 +14,6 @@
 - Painting
 
 ## Guides
-- [Residential Painting Jacksonville, Room by Room](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/residential-painting-jacksonville/): Residential Painting Jacksonville homeowners get help planning interior, exterior, and cabinet work with clear estimates. Call A New Leaf Painting Contractors
 - [House painters Jacksonville FL for your home](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/house-painters-jacksonville-fl/): House painters Jacksonville FL for careful prep, repairs, and interior or exterior work. Get a clear estimate from A New Leaf in Jacksonville today.
 - [Interior Painters in Jacksonville FL](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/interior-painters-jacksonville-fl/): If you're looking for interior painters in jacksonville fl, choose a provider who explains the prep, surfaces, paint plan, and schedule before work begins.
 - [Exterior Painters in Jacksonville FL](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/exterior-painters-jacksonville-fl/): If you’re searching for exterior painters in jacksonville fl, choose a contractor who looks closely at the surfaces and explains the preparation, products, an
@@ -28,6 +27,7 @@
 - [Painting Contractors in Jacksonville for Kitchen Cabinets](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/painting-contractors-in-jacksonville-for-kitchen-cabinets/): If you're looking for painting contractors in Jacksonville for kitchen cabinets, choose a provider who can explain the preparation, coating, and curing steps
 - [Urgent Rental Repainting in Jacksonville](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/urgent-rental-repainting-in-jacksonville/): For urgent rental repainting in jacksonville, the best first step is to confirm when the unit must be ready, then ask a painting contractor to check the walls
 - [How Much Does Garage Painting Cost in Jacksonville?](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/how-much-does-garage-painting-cost-in-jacksonville/): If you are asking, "how much does garage painting cost in jacksonville?" the answer depends on the size and condition of the garage, the surfaces you want
+- [Residential Painting Jacksonville, Room by Room](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/residential-painting-jacksonville/): Residential Painting Jacksonville homeowners get help planning interior, exterior, and cabinet work with clear estimates. Call A New Leaf Painting Contractors
 - [Best House Painters Fl Jacksonville](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/best-house-painters-fl-jacksonville/): Best House Painters Fl Jacksonville helps you compare project scope and preparation in Jacksonville. Request a free estimate from A New Leaf Painting Contract
 - [House Painters Jacksonville for a well-planned job](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/house-painters-jacksonville/): House Painters Jacksonville for a clear project plan, careful surface prep, and home painting. Call A New Leaf Painting Contractors to arrange an estimate.
 - [House Painting Jacksonville, Planned With Care](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/house-painting-jacksonville/): House Painting Jacksonville homeowners can plan with careful prep, clear estimates, and repair options from A New Leaf Painting Contractors. Call today.
@@ -52,4 +52,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/a-new-leaf-painting-contractors-jacksonville/news/rss.xml)
-- [Main resource site](https://new-leaf-painting-jacksonville.localwebsites.chatgpt.site)
+- [Main resource site](https://a-new-leaf-jacksonville-painting.localwebsites.chatgpt.site)
